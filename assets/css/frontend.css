@@ -1,0 +1,111 @@
+/**
+ * Checkout Fee Manager — Frontend styles
+ */
+
+.cfm-progress {
+	margin: 0 0 1.25em;
+	padding: 12px 14px;
+	background: #f8f9fa;
+	border: 1px solid #e2e4e7;
+	border-radius: 6px;
+}
+
+.cfm-progress__bar {
+	height: 10px;
+	background: #e2e4e7;
+	border-radius: 999px;
+	overflow: hidden;
+	margin-bottom: 8px;
+}
+
+.cfm-progress__fill {
+	height: 100%;
+	background: linear-gradient(90deg, #2271b1, #135e96);
+	border-radius: 999px;
+	transition: width 0.35s ease;
+	min-width: 0;
+}
+
+.cfm-progress__message {
+	margin: 0;
+	font-size: 0.9em;
+	line-height: 1.4;
+}
+
+.cfm-optional-fees {
+	margin: 1.5em 0;
+	padding: 1em 1.25em;
+	border: 1px solid #e2e4e7;
+	border-radius: 6px;
+	background: #fff;
+}
+
+.cfm-optional-fees h3 {
+	margin-top: 0;
+	font-size: 1.1em;
+}
+
+.cfm-optional-fees .description {
+	display: block;
+	margin: 0.25em 0 0 1.6em;
+	font-size: 0.9em;
+	color: #666;
+}
+
+.cfm-optional-fees__radio-group {
+	border: 0;
+	margin: 0.75em 0;
+	padding: 0;
+}
+
+.cfm-optional-fees__radio-group legend {
+	font-weight: 600;
+	margin-bottom: 0.4em;
+}
+
+.cfm-optional-fees__radio-group label {
+	display: block;
+	margin: 0.35em 0;
+}
+
+.cfm-optional-amount {
+	white-space: nowrap;
+}
+
+.cfm-fee-tip {
+	cursor: help;
+	color: #2271b1;
+	font-size: 0.85em;
+	font-weight: 600;
+	margin-left: 2px;
+}
+
+.cfm-checkout-messages,
+.cfm-payment-fee-hints {
+	margin: 0 0 1em;
+	padding: 10px 12px;
+	background: #f0f6fc;
+	border-left: 3px solid #2271b1;
+	border-radius: 0 4px 4px 0;
+	font-size: 0.95em;
+}
+
+.cfm-payment-fee-hints ul {
+	margin: 0.4em 0 0;
+	padding-left: 1.2em;
+}
+
+.cfm-payment-fee-hints__title {
+	margin: 0;
+}
+
+.cfm-fee-desc-list {
+	margin: 0;
+	padding-left: 1.1em;
+	font-size: 0.9em;
+	color: #555;
+}
+
+.cfm-fee-descriptions td {
+	padding-top: 0 !important;
+}

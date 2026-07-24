@@ -1,0 +1,284 @@
+/**
+ * Checkout Fee Manager — Admin styles
+ */
+
+.cfm-wrap {
+	max-width: 1400px;
+}
+
+.cfm-edit-layout {
+	display: flex;
+	gap: 20px;
+	align-items: flex-start;
+	margin-top: 16px;
+}
+
+.cfm-edit-main {
+	flex: 2;
+	min-width: 0;
+}
+
+.cfm-edit-side {
+	flex: 0 0 300px;
+}
+
+.cfm-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 16px 20px 20px;
+	margin-bottom: 16px;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.cfm-card h2 {
+	margin: 0 0 12px;
+	padding: 0;
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.cfm-badge {
+	display: inline-block;
+	background: #f0f0f1;
+	color: #2c3338;
+	border-radius: 4px;
+	padding: 2px 8px;
+	font-size: 11px;
+	font-weight: 600;
+	margin-right: 4px;
+	text-transform: uppercase;
+	letter-spacing: 0.02em;
+}
+
+.cfm-badge--green {
+	background: #edfaef;
+	color: #007017;
+}
+
+.cfm-badge--blue {
+	background: #eef5fa;
+	color: #0a4b78;
+}
+
+.cfm-status {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.cfm-status--enabled {
+	background: #edfaef;
+	color: #007017;
+}
+
+.cfm-status--disabled {
+	background: #f6f7f7;
+	color: #646970;
+}
+
+/* Visual builder */
+.cfm-builder {
+	background: #f6f7f7;
+	border: 1px dashed #c3c4c7;
+	border-radius: 8px;
+	padding: 16px;
+}
+
+.cfm-builder__if,
+.cfm-builder__then {
+	margin-bottom: 10px;
+	font-size: 13px;
+}
+
+.cfm-conditions {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.cfm-condition-row,
+.cfm-condition-group {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 10px;
+}
+
+.cfm-condition-group {
+	flex-direction: column;
+	align-items: stretch;
+	border-left: 3px solid #2271b1;
+}
+
+.cfm-condition-group__header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.cfm-condition-group__body {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.cfm-condition-row select,
+.cfm-condition-row input[type="text"],
+.cfm-condition-row input[type="number"] {
+	max-width: 180px;
+}
+
+.cfm-then-summary {
+	display: inline-block;
+	margin-left: 8px;
+	padding: 4px 10px;
+	background: #fff;
+	border-radius: 4px;
+	border: 1px solid #dcdcde;
+}
+
+.cfm-tiers {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin: 8px 0;
+}
+
+.cfm-tier-row {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.cfm-tier-row input {
+	width: 90px;
+}
+
+.cfm-tips {
+	margin: 0;
+	padding-left: 1.2em;
+	color: #50575e;
+	font-size: 13px;
+}
+
+.cfm-tips li {
+	margin-bottom: 8px;
+}
+
+/* Stats */
+.cfm-stats-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 16px;
+	margin: 16px 0;
+}
+
+.cfm-stat-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 18px;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.cfm-stat-card__label {
+	font-size: 12px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #646970;
+	font-weight: 600;
+}
+
+.cfm-stat-card__value {
+	font-size: 24px;
+	font-weight: 700;
+	color: #1d2327;
+}
+
+.cfm-templates-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 16px;
+	margin-top: 16px;
+}
+
+.cfm-template-card h2 {
+	font-size: 16px;
+}
+
+.cfm-recent-logs {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	max-height: 420px;
+	overflow: auto;
+}
+
+.cfm-recent-logs li {
+	padding: 8px 0;
+	border-bottom: 1px solid #f0f0f1;
+	font-size: 13px;
+}
+
+.cfm-analytics-filters {
+	display: flex;
+	gap: 12px;
+	align-items: center;
+	margin: 12px 0 4px;
+}
+
+/* Simulator results */
+.cfm-sim-fee-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.cfm-sim-fee-list li {
+	padding: 10px 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	margin-bottom: 8px;
+	background: #fafafa;
+}
+
+.cfm-sim-fee-list .amount {
+	float: right;
+	font-weight: 700;
+}
+
+.cfm-sim-total {
+	font-size: 18px;
+	font-weight: 700;
+	margin-top: 12px;
+	padding-top: 12px;
+	border-top: 2px solid #1d2327;
+}
+
+.cfm-sim-skipped {
+	margin-top: 16px;
+	font-size: 12px;
+	color: #646970;
+}
+
+@media (max-width: 960px) {
+	.cfm-edit-layout {
+		flex-direction: column;
+	}
+
+	.cfm-edit-side {
+		flex: 1 1 auto;
+		width: 100%;
+	}
+}
